@@ -1,0 +1,216 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b1120;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #101a2c;
+}
+
+.logo {
+    font-size: 28px;
+    color: white;
+}
+
+.logo span, h1 span {
+    color: #a3e635;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+}
+
+.navbar ul a:hover {
+    color: #a3e635;
+}
+
+.nav-btn, .main-btn {
+    background: #a3e635;
+    color: #101a2c !important;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(90deg, #0b1120 35%, #152b37);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #a3e635;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    line-height: 1.7;
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+section:not(.hero) {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+.sports-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.sport-card, .plan-card {
+    background: #17243a;
+    padding: 30px 22px;
+    border: 1px solid #293b53;
+    border-radius: 12px;
+    width: 240px;
+    transition: 0.3s;
+}
+
+.sport-card:hover, .plan-card:hover {
+    transform: translateY(-7px);
+    border-color: #a3e635;
+}
+
+.sport-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.sport-card p, .plan-card p {
+    color: #b9c4d3;
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+.membership {
+    background: #101a2c;
+}
+
+.plan-card h2 {
+    color: #a3e635;
+    margin: 20px 0;
+}
+
+.plan-card .main-btn {
+    margin-top: 20px;
+}
+
+.featured {
+    border: 2px solid #a3e635;
+}
+
+.join form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.join input, .join select {
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #34445c;
+    background: #17243a;
+    color: white;
+    outline: none;
+}
+
+.join button {
+    padding: 15px;
+    background: #a3e635;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact {
+    background: #101a2c;
+}
+
+.contact p {
+    margin: 12px;
+    color: #cbd5e1;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #080d18;
+    color: #aab4c2;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .sports-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
