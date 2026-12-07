@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPORTIFY | Sports Club Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">SPORT<span>IFY</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#sports">Sports</a></li>
+                <li><a href="#membership">Membership</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#join" class="nav-btn">Join Now</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO SPORTIFY CLUB</p>
+            <h1>YOUR GAME.<br>YOUR <span>PASSION.</span></h1>
+            <p>
+                Manage your sports activities, memberships
+                and training programs in one place.
+            </p>
+            <a href="#join" class="main-btn">Get Started</a>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>ABOUT OUR CLUB</h2>
+        <p>
+            SPORTIFY is a modern sports club management system
+            designed to manage players, coaches, memberships
+            and sports activities efficiently.
+        </p>
+    </section>
+
+    <section class="sports" id="sports">
+        <h2>OUR SPORTS</h2>
+
+        <div class="sports-container">
+            <div class="sport-card">
+                <div class="sport-icon">🏏</div>
+                <h3>Cricket</h3>
+                <p>Professional cricket training and practice.</p>
+            </div>
+
+            <div class="sport-card">
+                <div class="sport-icon">⚽</div>
+                <h3>Football</h3>
+                <p>Improve your football skills and teamwork.</p>
+            </div>
+
+            <div class="sport-card">
+                <div class="sport-icon">🤼</div>
+                <h3>Kabaddi</h3>
+                <p>Build strength, strategy and confidence.</p>
+            </div>
+
+            <div class="sport-card">
+                <div class="sport-icon">🏸</div>
+                <h3>Badminton</h3>
+                <p>Learn and improve your badminton skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="membership" id="membership">
+        <h2>MEMBERSHIP PLANS</h2>
+
+        <div class="sports-container">
+            <div class="plan-card">
+                <h3>Basic Plan</h3>
+                <h2>₹999</h2>
+                <p>Monthly Membership</p>
+                <a href="#join" class="main-btn">Choose Plan</a>
+            </div>
+
+            <div class="plan-card featured">
+                <h3>Standard Plan</h3>
+                <h2>₹2499</h2>
+                <p>Quarterly Membership</p>
+                <a href="#join" class="main-btn">Choose Plan</a>
+            </div>
+
+            <div class="plan-card">
+                <h3>Premium Plan</h3>
+                <h2>₹4999</h2>
+                <p>Yearly Membership</p>
+                <a href="#join" class="main-btn">Choose Plan</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="join" id="join">
+        <h2>JOIN OUR SPORTS CLUB</h2>
+        <form id="registrationForm">
+            <input type="text" placeholder="Enter Your Name" required>
+            <input type="email" placeholder="Enter Your Email" required>
+
+            <select required>
+                <option value="">Select Sport</option>
+                <option>Cricket</option>
+                <option>Football</option>
+                <option>Kabaddi</option>
+                <option>Badminton</option>
+            </select>
+
+            <select required>
+                <option value="">Select Membership</option>
+                <option>Basic</option>
+                <option>Standard</option>
+                <option>Premium</option>
+            </select>
+
+            <button type="submit">Register Now</button>
+        </form>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>CONTACT US</h2>
+        <p>Email: sportifyclub@gmail.com</p>
+        <p>Phone: +91 9876543210</p>
+    </section>
+
+    <footer>
+        <p>© 2026 SPORTIFY Sports Club Management System</p>
+        <p>Designed for Academic Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
